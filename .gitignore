@@ -1,0 +1,16 @@
+# Raw dataset files (large public Kaggle CSVs and geolocation SQL splits)
+Source/archive/
+*.csv
+
+# Environment and secrets
+.env
+.env.*
+
+# Backup and temporary files
+*.bak
+*.tmp
+*.swp
+*~
+*.log
+.DS_Store
+Thumbs.db
